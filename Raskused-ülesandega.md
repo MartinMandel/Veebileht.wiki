@@ -1,1 +1,1 @@
-Welcome to the Veebileht wiki!
+Esimesed raskused tekkisid Giti kasutamisega. Segadus git bashis reposse addimisega.
