@@ -1,1 +1,0 @@
-Esimesed raskused tekkisid Giti kasutamisega. Segadus git bashis reposse addimisega.
